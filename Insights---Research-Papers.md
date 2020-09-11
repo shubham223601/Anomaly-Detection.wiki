@@ -1,7 +1,7 @@
 Insights - Research Papers
 
 
-[[Adversarially Learned One-Class Classifier for Novelty Detection]]
+[[Adversarially Learned One-Class Classifier for Novelty Detection]]<br />
 [[Deep Autoencoding Models for Unsupervised Anomaly Segmentation in Brain MR Images]]
 [[Deep Generative Models in the Real-World: An Open Challenge from Medical Imaging]]
 [[Image anomaly detection with capsule networks and imbalanced datasets]]
