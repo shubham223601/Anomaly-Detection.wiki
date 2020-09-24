@@ -2,9 +2,17 @@
 
 ## Primary Goals
 
-1. Literature Survey(Important points presented in the paper, type of the architecture used and so on.
-2. Personal Contribution(In terms of Model Implementation of the papers read, Data Pre and Post processing , Evaluation metric and so on.
+1. Literature Survey, comprising of 
+> Important points presented in the paper 
+> Type of the architecture Used
+
+2. Personal Contribution
+> Implementation of presented model 
+> Data Cleaning and Pre processing
+> Evaluation metric
+
 3. Additional Insights 
+> Any Interesting worth to be noted
 
 ## Insights - Research Papers
 
